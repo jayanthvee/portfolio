@@ -1,4 +1,4 @@
-/* jayanth.ca — clean archival paper meets early-2000s web portal */
+/* jayanth.ca — clean archival paper with restrained early-2000s web framing */
 
 :root {
   --bg: #faf9f5;
@@ -66,11 +66,11 @@ a:hover {
   text-decoration-thickness: 1.5px;
 }
 
-/* Early-2000s UCI-navy top directory bar (restrained, crisp) */
+/* Restrained early-2000s UCI-navy top bar */
 .portal-bar {
   background: var(--uci-navy);
   color: #f3f2ed;
-  border-bottom: 3px solid var(--uci-gold);
+  border-bottom: 2px solid var(--uci-gold);
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 12px;
 }
@@ -89,9 +89,8 @@ a:hover {
 .portal-brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   font-weight: 500;
-  letter-spacing: 0.02em;
 }
 
 .portal-brand a,
@@ -126,7 +125,7 @@ a:hover {
   border-style: inset;
 }
 
-/* Sub-nav strip (classic 2000s directory pipe bar) */
+/* Sub-nav strip */
 .subnav {
   background: var(--surface);
   border-bottom: 1px solid var(--rule);
@@ -174,17 +173,17 @@ a:hover {
   font-size: 11px;
 }
 
-/* Main reading column */
+/* Main column */
 .page {
   max-width: 720px;
   margin: 0 auto;
   padding: 2.25rem 20px 0;
 }
 
-/* Intro with larger framed photo */
+/* Intro with larger portrait */
 .intro {
   display: grid;
-  grid-template-columns: 1fr 205px;
+  grid-template-columns: 1fr 210px;
   gap: 1.75rem;
   align-items: start;
   margin-bottom: 2.5rem;
@@ -210,23 +209,13 @@ a:hover {
 }
 
 .uci-strip {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 1.15rem 0;
+  margin: 1.1rem 0;
   padding: 9px 12px;
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-left: 4px solid var(--uci-blue);
+  border-left: 3px solid var(--uci-blue);
   font-size: 0.92rem;
   line-height: 1.45;
-}
-
-.uci-strip svg {
-  flex: 0 0 auto;
-  width: 44px;
-  height: 30px;
-  image-rendering: pixelated;
 }
 
 .uci-strip .zot {
@@ -245,19 +234,18 @@ a:hover {
 }
 
 .portrait {
-  margin: 0.15rem 0 0;
+  margin: 0.1rem 0 0;
   padding: 5px;
   background: var(--surface);
-  border: 2px inset var(--rule);
+  border: 1px solid var(--rule);
 }
 
 .portrait img {
   display: block;
   width: 100%;
-  height: 248px;
+  height: 256px;
   object-fit: cover;
   object-position: 50% 62%;
-  border: 1px solid var(--rule);
 }
 
 .portrait figcaption {
@@ -342,32 +330,41 @@ h2 {
   margin-bottom: 0;
 }
 
-/* Classic early-2000s portal footer (clean + purposeful jank) */
+/* Clean early-2000s directory footer (pure CSS text chips, zero SVGs) */
 .portal-footer {
   max-width: 720px;
   margin: 3rem auto 0;
   padding: 1.25rem 20px 0;
-  border-top: 2px groove var(--rule);
+  border-top: 1px solid var(--rule);
   text-align: center;
 }
 
-.badge-row {
+.chip-row {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
   margin-bottom: 1rem;
+  font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
+  font-size: 11px;
 }
 
-.badge-row svg {
-  display: block;
-  width: 88px;
-  height: 31px;
-  image-rendering: pixelated;
+.chip {
+  display: inline-block;
+  padding: 3px 8px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+}
+
+.chip-uci {
+  background: var(--uci-navy);
+  color: var(--uci-gold);
+  border-color: var(--uci-navy);
 }
 
 .footer-links {
-  margin: 0 0 0.55rem;
+  margin: 0 0 0.5rem;
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 0.78rem;
 }
@@ -396,7 +393,7 @@ h2 {
   }
 
   .portrait {
-    max-width: 215px;
+    max-width: 220px;
   }
 
   .index-list li {
