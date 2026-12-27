@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>jayanth.ca — Jayanth Vasupilli</title>
   <meta name="description" content="Jayanth Vasupilli — CSE @ UC Irvine '29, Forward Deployed Engineer @ Hrud.ai." />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=4" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=5" />
+  <link rel="stylesheet" href="./style.css?v=6" />
   <script>
     if (localStorage.getItem("theme") === "dark") {
       document.documentElement.setAttribute("data-theme", "dark");
@@ -21,8 +21,8 @@
     <div class="portal-bar-inner">
       <span class="portal-brand">
         <a href="./">jayanth.ca</a>
-        <span style="opacity: 0.5;">/</span>
-        <span style="color: #ffd200;">index</span>
+        <span style="opacity: 0.45;">/</span>
+        <span style="opacity: 0.85;">index</span>
       </span>
       <span class="portal-controls">
         <label for="jump-menu" style="position:absolute;left:-9999px;">Where to go</label>
@@ -33,6 +33,7 @@
           <option value="#outside">Outside the Code</option>
           <option value="./writing/">All Writing (/writing/)</option>
           <option value="https://github.com/jayanthvee">GitHub (@jayanthvee)</option>
+          <option value="https://letterboxd.com/vjayanth/">Letterboxd (@vjayanth)</option>
           <option value="mailto:mailjaitu@gmail.com">Send Email</option>
         </select>
         <button type="button" id="theme-toggle">dark</button>
@@ -49,7 +50,7 @@
         <a href="https://github.com/jayanthvee"><span class="chev">&raquo;</span>github</a>
         <a href="mailto:mailjaitu@gmail.com"><span class="chev">&raquo;</span>email</a>
       </div>
-      <span class="uci-tag">UC IRVINE &middot; CSE '29 &middot; ZOT!</span>
+      <span class="loc-tag">Irvine, CA</span>
     </div>
   </nav>
 
@@ -57,17 +58,15 @@
     <div class="intro">
       <div class="intro-copy">
         <h1>Jayanth Vasupilli</h1>
-        <p class="role-line">Forward Deployed Engineer @ Hrud.ai &middot; Irvine, CA</p>
+        <p class="role-line">CSE @ UC Irvine '29 &middot; Forward Deployed Engineer @ Hrud.ai</p>
         <p>
           Building AI systems, agents, and cloud infrastructure that actually hold up in
           production.
         </p>
-
-        <div class="uci-strip">
-          <strong>UC Irvine</strong> — B.S. Computer Science &amp; Engineering (Class of 2029)<br />
-          <span class="zot">Anteaters &middot; Donald Bren ICS &amp; Samueli Engineering</span>
-        </div>
-
+        <p>
+          Studying Computer Science &amp; Engineering at UC Irvine (Donald Bren ICS &amp; Samueli
+          Engineering).
+        </p>
         <p class="meta-line">
           <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a> &middot;
           <a href="https://github.com/jayanthvee">github.com/jayanthvee</a> &middot;
@@ -76,8 +75,8 @@
       </div>
 
       <figure class="portrait">
-        <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="198" height="256" />
-        <figcaption>me_niagara.jpg &middot; 218 KB</figcaption>
+        <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="200" height="256" />
+        <figcaption>me_niagara.jpg &middot; <span>UCI '29</span></figcaption>
       </figure>
     </div>
 
@@ -145,19 +144,66 @@
       <ul class="index-list">
         <li>
           <span class="stamp">films</span>
-          <div><a href="https://letterboxd.com/vjayanth/">letterboxd.com/vjayanth</a></div>
+          <div>
+            <div class="media-grid">
+              <a class="media-card" href="https://letterboxd.com/vjayanth/film/parasite-2019/">
+                <img class="media-art poster" src="./assets/films/parasite.jpg" alt="Parasite (2019)" loading="lazy" />
+                <span class="media-title">Parasite</span>
+                <span class="media-sub">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </a>
+              <a class="media-card" href="https://letterboxd.com/vjayanth/film/grave-of-the-fireflies/">
+                <img class="media-art poster" src="./assets/films/grave-of-the-fireflies.jpg" alt="Grave of the Fireflies (1988)" loading="lazy" />
+                <span class="media-title">Grave of the Fireflies</span>
+                <span class="media-sub">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </a>
+              <a class="media-card" href="https://letterboxd.com/vjayanth/film/dead-poets-society/">
+                <img class="media-art poster" src="./assets/films/dead-poets-society.jpg" alt="Dead Poets Society (1989)" loading="lazy" />
+                <span class="media-title">Dead Poets Society</span>
+                <span class="media-sub">&#9733;&#9733;&#9733;&#9733;&frac12;</span>
+              </a>
+              <a class="media-card" href="https://letterboxd.com/vjayanth/film/the-odyssey-2026/">
+                <img class="media-art poster" src="./assets/films/the-odyssey.jpg" alt="The Odyssey (2026)" loading="lazy" />
+                <span class="media-title">The Odyssey</span>
+                <span class="media-sub">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </a>
+            </div>
+            <a class="media-more" href="https://letterboxd.com/vjayanth/">more on letterboxd.com/vjayanth &rarr;</a>
+          </div>
         </li>
+
+        <li>
+          <span class="stamp">music</span>
+          <div>
+            <div class="media-grid">
+              <div class="media-card">
+                <img class="media-art square" src="./assets/albums/distant-lover.jpg" alt="Marvin Gaye — Distant Lover" loading="lazy" />
+                <span class="media-title">Distant Lover</span>
+                <span class="media-sub">Marvin Gaye</span>
+              </div>
+              <div class="media-card">
+                <img class="media-art square" src="./assets/albums/at-the-crossroads.jpg" alt="The Notations — At The Crossroads" loading="lazy" />
+                <span class="media-title">At The Crossroads</span>
+                <span class="media-sub">The Notations</span>
+              </div>
+              <div class="media-card">
+                <img class="media-art square" src="./assets/albums/die-today.jpg" alt="Fakemink — Die Today" loading="lazy" />
+                <span class="media-title">Die Today</span>
+                <span class="media-sub">Fakemink</span>
+              </div>
+              <div class="media-card">
+                <img class="media-art square" src="./assets/albums/club-sleep.jpg" alt="Fakemink — Club Sleep" loading="lazy" />
+                <span class="media-title">Club Sleep</span>
+                <span class="media-sub">Fakemink</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
         <li>
           <span class="stamp">scent</span>
           <div>Omanluxury glazer.</div>
         </li>
-        <li>
-          <span class="stamp">music</span>
-          <div>
-            Marvin Gaye (<em>Distant Lover</em>), The Notations (<em>At The Crossroads</em>),
-            Fakemink (<em>Die Today</em>, <em>Club Sleep</em>).
-          </div>
-        </li>
+
         <li>
           <span class="stamp">f1</span>
           <div>Ferrari.</div>
@@ -167,12 +213,6 @@
   </main>
 
   <footer class="portal-footer">
-    <div class="chip-row">
-      <span class="chip chip-uci">UC IRVINE CSE '29 &middot; ZOT!</span>
-      <span class="chip">FDE @ HRUD.AI</span>
-      <span class="chip">PLAIN HTML &amp; CSS</span>
-      <span class="chip">ZERO TRACKERS</span>
-    </div>
     <p class="footer-links">
       <a href="./">Home</a><span class="sep">|</span>
       <a href="./writing/">Writing</a><span class="sep">|</span>
@@ -182,8 +222,7 @@
       <a href="mailto:mailjaitu@gmail.com">Email</a>
     </p>
     <p class="footer-fine">
-      Best viewed in any browser &middot; Last updated Dec 2026<br />
-      &copy; 2026 Jayanth Vasupilli &middot; Irvine, CA
+      &copy; 2026 Jayanth Vasupilli &middot; Irvine, CA &middot; Updated Dec 2026
     </p>
   </footer>
 

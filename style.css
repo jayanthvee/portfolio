@@ -1,4 +1,4 @@
-/* jayanth.ca — clean archival paper with restrained early-2000s web framing */
+/* jayanth.ca — clean archival paper with subtle early-2000s structure */
 
 :root {
   --bg: #faf9f5;
@@ -9,7 +9,8 @@
   --link: #0033cc;
   --visited: #551a8b;
   --link-hover: #001c75;
-  --uci-navy: #002244;
+  --bar-bg: #181816;
+  --bar-fg: #f3f2ed;
   --uci-blue: #0064a4;
   --uci-gold: #ffd200;
 }
@@ -23,8 +24,9 @@ html[data-theme="dark"] {
   --link: #7aa6ff;
   --visited: #b894ff;
   --link-hover: #a7c4ff;
-  --uci-navy: #0a192f;
-  --uci-blue: #3b8cc4;
+  --bar-bg: #0b0c0e;
+  --bar-fg: #e8e6df;
+  --uci-blue: #1b7bb9;
   --uci-gold: #ffd200;
 }
 
@@ -66,11 +68,11 @@ a:hover {
   text-decoration-thickness: 1.5px;
 }
 
-/* Restrained early-2000s UCI-navy top bar */
+/* Neutral early-2000s top bar */
 .portal-bar {
-  background: var(--uci-navy);
-  color: #f3f2ed;
-  border-bottom: 2px solid var(--uci-gold);
+  background: var(--bar-bg);
+  color: var(--bar-fg);
+  border-bottom: 1px solid #000000;
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 12px;
 }
@@ -100,7 +102,7 @@ a:hover {
 }
 
 .portal-brand a:hover {
-  color: var(--uci-gold);
+  text-decoration: underline;
 }
 
 .portal-controls {
@@ -163,12 +165,11 @@ a:hover {
 }
 
 .chev {
-  color: var(--uci-blue);
-  font-weight: bold;
+  color: var(--muted);
   margin-right: 3px;
 }
 
-.uci-tag {
+.loc-tag {
   color: var(--muted);
   font-size: 11px;
 }
@@ -180,18 +181,18 @@ a:hover {
   padding: 2.25rem 20px 0;
 }
 
-/* Intro with larger portrait */
+/* Intro with UCI-colored picture frame */
 .intro {
   display: grid;
-  grid-template-columns: 1fr 210px;
+  grid-template-columns: 1fr 214px;
   gap: 1.75rem;
   align-items: start;
-  margin-bottom: 2.5rem;
+  margin-bottom: 2.6rem;
 }
 
 .intro h1 {
   margin: 0 0 0.35rem;
-  font-size: 1.9rem;
+  font-size: 1.95rem;
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.15;
@@ -208,36 +209,21 @@ a:hover {
   margin: 0 0 0.9rem;
 }
 
-.uci-strip {
-  margin: 1.1rem 0;
-  padding: 9px 12px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-left: 3px solid var(--uci-blue);
-  font-size: 0.92rem;
-  line-height: 1.45;
-}
-
-.uci-strip .zot {
-  font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
-  font-size: 0.72rem;
-  color: var(--uci-blue);
-  font-weight: 500;
-}
-
 .meta-line {
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 0.78rem;
   color: var(--muted);
-  margin-top: 1rem !important;
+  margin-top: 1.15rem !important;
   margin-bottom: 0 !important;
 }
 
+/* UCI Blue & Gold picture frame — the one UCI color accent on the page */
 .portrait {
   margin: 0.1rem 0 0;
   padding: 5px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
+  background: var(--uci-blue);
+  border: 2px solid var(--uci-gold);
+  box-shadow: 0 0 0 1px var(--uci-blue);
 }
 
 .portrait img {
@@ -246,23 +232,29 @@ a:hover {
   height: 256px;
   object-fit: cover;
   object-position: 50% 62%;
+  border: 1px solid rgba(255, 210, 0, 0.75);
 }
 
 .portrait figcaption {
   margin-top: 5px;
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
-  font-size: 11px;
-  color: var(--muted);
+  font-size: 10.5px;
+  color: #ffffff;
   text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.portrait figcaption span {
+  color: var(--uci-gold);
 }
 
 /* Sections */
 section {
-  margin-bottom: 2.4rem;
+  margin-bottom: 2.5rem;
 }
 
 h2 {
-  margin: 0 0 0.8rem;
+  margin: 0 0 0.85rem;
   padding-bottom: 0.32rem;
   border-bottom: 1px solid var(--rule);
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
@@ -283,10 +275,10 @@ h2 {
 .index-list li {
   display: grid;
   grid-template-columns: 5.5rem 1fr;
-  gap: 0.2rem 1rem;
-  padding: 0.7rem 0;
+  gap: 0.25rem 1rem;
+  padding: 0.75rem 0;
   border-bottom: 1px dotted var(--rule);
-  align-items: baseline;
+  align-items: start;
 }
 
 .index-list li:last-child {
@@ -298,6 +290,7 @@ h2 {
   font-size: 0.76rem;
   color: var(--muted);
   white-space: nowrap;
+  padding-top: 0.15rem;
 }
 
 .item-title {
@@ -317,54 +310,81 @@ h2 {
   color: var(--muted);
 }
 
-.notes-list {
-  margin: 0;
-  padding-left: 1.25rem;
+/* Media grids (album covers & Letterboxd posters) */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 2px;
 }
 
-.notes-list li {
-  margin-bottom: 0.45rem;
+.media-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
 }
 
-.notes-list li:last-child {
-  margin-bottom: 0;
+.media-card:visited {
+  color: inherit;
 }
 
-/* Clean early-2000s directory footer (pure CSS text chips, zero SVGs) */
+.media-card:hover .media-title {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.media-art {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  margin-bottom: 5px;
+}
+
+.media-art.square {
+  aspect-ratio: 1 / 1;
+}
+
+.media-art.poster {
+  aspect-ratio: 2 / 3;
+}
+
+.media-title {
+  display: block;
+  font-size: 0.84rem;
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.media-sub {
+  display: block;
+  margin-top: 1px;
+  font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
+  font-size: 0.68rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.media-more {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
+  font-size: 0.74rem;
+}
+
+/* Clean minimal early-2000s footer */
 .portal-footer {
   max-width: 720px;
   margin: 3rem auto 0;
-  padding: 1.25rem 20px 0;
+  padding: 1.15rem 20px 0;
   border-top: 1px solid var(--rule);
   text-align: center;
 }
 
-.chip-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-  margin-bottom: 1rem;
-  font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
-  font-size: 11px;
-}
-
-.chip {
-  display: inline-block;
-  padding: 3px 8px;
-  background: var(--surface);
-  color: var(--ink);
-  border: 1px solid var(--rule);
-}
-
-.chip-uci {
-  background: var(--uci-navy);
-  color: var(--uci-gold);
-  border-color: var(--uci-navy);
-}
-
 .footer-links {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.45rem;
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 0.78rem;
 }
@@ -379,7 +399,6 @@ h2 {
   font-family: "IBM Plex Mono", "Courier New", Courier, monospace;
   font-size: 0.72rem;
   color: var(--muted);
-  line-height: 1.6;
 }
 
 @media (max-width: 600px) {
@@ -398,6 +417,11 @@ h2 {
 
   .index-list li {
     grid-template-columns: 1fr;
-    gap: 0.15rem;
+    gap: 0.35rem;
+  }
+
+  .media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 }
