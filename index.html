@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayanth Vasupilli</title>
+  <meta name="description" content="Jayanth Vasupilli — Building AI systems at Hrud.ai. CSE at UC Irvine." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      if (saved === "dark") document.documentElement.setAttribute("data-theme", "dark");
+    })();
+  </script>
+</head>
+<body>
+  <header class="masthead">
+    <h1 class="site-title"><a href="./">Jayanth Vasupilli</a></h1>
+    <nav class="nav" aria-label="Primary">
+      <a href="./" aria-current="page">[index]</a>
+      <a href="./writing/">[writing]</a>
+      <a href="https://github.com/jayanthvee">[github]</a>
+      <button class="theme-btn" id="theme-toggle" type="button">[dark]</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <div class="intro-copy">
+        <p>
+          Building AI systems at <strong>Hrud.ai</strong>. Studying Computer Science &amp; Engineering
+          at <strong>UC Irvine</strong> ('29).
+        </p>
+        <p>
+          Mostly shipping agents, cloud infrastructure, and verification tools that hold up in
+          production. Outside of code: Formula 1, powerlifting, and collecting fragrances.
+        </p>
+        <p class="meta-line">
+          Irvine, CA &middot;
+          <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a> &middot;
+          <a href="https://github.com/jayanthvee">github.com/jayanthvee</a>
+        </p>
+      </div>
+      <figure class="portrait">
+        <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="140" height="186" />
+        <figcaption>niagara, 2026</figcaption>
+      </figure>
+    </div>
+
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected Work</h2>
+      <ul class="index-list">
+        <li>
+          <span class="stamp">2026-11</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/process-lens">process-lens</a>
+            <span class="item-tags">(python, ts, chrome mv3)</span>
+            <span class="item-desc">
+              Teach a browser task once; run it idempotently across every row of a spreadsheet with
+              verification checks so nothing executes twice.
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2026-10</span>
+          <div>
+            <a class="item-title" href="https://github.com/codewhale-hq/Codewhale/pull/6906">CodeWhale PR #6906</a>
+            <span class="item-tags">(rust)</span>
+            <span class="item-desc">
+              Merged contributor fix to the open-source Rust terminal coding agent.
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2026-06</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/pocketHb">pocketHb</a>
+            <span class="item-tags">(python, pytorch)</span>
+            <span class="item-desc">
+              Open-source replication and confound audit of smartphone fingernail hemoglobin
+              estimation (Yakimov n=250). Caught a 1-line bounding-box bug that created a phantom
+              R&sup2; = +0.288 shortcut, fixed it, and published the null result (R&sup2; = &minus;0.058).
+            </span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="writing-heading">
+      <h2 id="writing-heading">Writing</h2>
+      <ul class="index-list">
+        <li>
+          <span class="stamp">2026-06</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">
+              Audit response: when a 1-line bbox bug creates phantom ML signal
+            </a>
+            <span class="item-tags">(github)</span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2025</span>
+          <div>
+            <a class="item-title" href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">
+              I trained an AI to recognize F1 cars from broadcast footage
+            </a>
+            <span class="item-tags">(medium)</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="notes-heading">
+      <h2 id="notes-heading">How I Build</h2>
+      <ul class="notes-list">
+        <li>Verify everything outside the system that wrote it — internal checks share the same blind spots.</li>
+        <li>Publish null results when the data says no; a wrong claim costs more than a negative result.</li>
+        <li>Plain tools, small diffs, and strict invariants beat bloated abstractions.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <span>plain html &amp; css &middot; no trackers &middot; no cookies</span>
+    <span>updated dec 2026</span>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      var root = document.documentElement;
+      function sync() {
+        btn.textContent = root.getAttribute("data-theme") === "dark" ? "[light]" : "[dark]";
+      }
+      sync();
+      btn.addEventListener("click", function () {
+        if (root.getAttribute("data-theme") === "dark") {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        sync();
+      });
+    })();
+  </script>
+</body>
+</html>
