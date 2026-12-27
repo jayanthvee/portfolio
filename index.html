@@ -3,151 +3,154 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jayanth Vasupilli</title>
-  <meta name="description" content="Jayanth Vasupilli — Building AI systems at Hrud.ai. CSE at UC Irvine." />
+  <title>jayanth.ca — Jayanth Vasupilli</title>
+  <meta name="description" content="Jayanth Vasupilli. Building AI systems at Hrud.ai. CSE @ UC Irvine '29." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
   <script>
-    (function () {
-      var saved = localStorage.getItem("theme");
-      if (saved === "dark") document.documentElement.setAttribute("data-theme", "dark");
-    })();
+    if (localStorage.getItem("invert") === "1") document.documentElement.classList.add("invert");
   </script>
 </head>
 <body>
-  <header class="masthead">
-    <h1 class="site-title"><a href="./">Jayanth Vasupilli</a></h1>
-    <nav class="nav" aria-label="Primary">
-      <a href="./" aria-current="page">[index]</a>
+  <div class="topbar">
+    <span class="topbar-path">INDEX OF /jayanth.ca/</span>
+    <span class="topbar-nav">
+      <a href="./">[home]</a>
       <a href="./writing/">[writing]</a>
       <a href="https://github.com/jayanthvee">[github]</a>
-      <button class="theme-btn" id="theme-toggle" type="button">[dark]</button>
-    </nav>
-  </header>
+      <a href="mailto:mailjaitu@gmail.com">[email]</a>
+      <button type="button" id="invert-btn">invert</button>
+    </span>
+  </div>
 
-  <main>
-    <div class="intro">
-      <div class="intro-copy">
-        <p>
-          Building AI systems at <strong>Hrud.ai</strong>. Studying Computer Science &amp; Engineering
-          at <strong>UC Irvine</strong> ('29).
-        </p>
-        <p>
-          Mostly shipping agents, cloud infrastructure, and verification tools that hold up in
-          production. Outside of code: Formula 1, powerlifting, and collecting fragrances.
-        </p>
-        <p class="meta-line">
-          Irvine, CA &middot;
-          <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a> &middot;
-          <a href="https://github.com/jayanthvee">github.com/jayanthvee</a>
-        </p>
-      </div>
-      <figure class="portrait">
-        <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="140" height="186" />
-        <figcaption>niagara, 2026</figcaption>
-      </figure>
+  <div class="header-grid">
+    <div class="bio-col">
+      <h1>Jayanth Vasupilli</h1>
+      <p class="subtitle">CSE @ UC Irvine '29 | Forward Deployed Engineer @ Hrud.ai | Irvine, CA</p>
+      <p>
+        I build AI systems, agents, and infra that survive contact with real users.
+        Most of my work is in private production repos; the stuff below is public.
+      </p>
+      <p>
+        Outside of code: Formula 1, powerlifting, collecting fragrances.
+      </p>
+      <p class="mono">
+        mail: <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a><br />
+        code: <a href="https://github.com/jayanthvee">github.com/jayanthvee</a><br />
+        text: <a href="https://medium.com/@mailjaitu">medium.com/@mailjaitu</a>
+      </p>
     </div>
 
-    <section aria-labelledby="work-heading">
-      <h2 id="work-heading">Selected Work</h2>
-      <ul class="index-list">
-        <li>
-          <span class="stamp">2026-11</span>
-          <div>
-            <a class="item-title" href="https://github.com/jayanthvee/process-lens">process-lens</a>
-            <span class="item-tags">(python, ts, chrome mv3)</span>
-            <span class="item-desc">
-              Teach a browser task once; run it idempotently across every row of a spreadsheet with
-              verification checks so nothing executes twice.
-            </span>
-          </div>
-        </li>
-        <li>
-          <span class="stamp">2026-10</span>
-          <div>
-            <a class="item-title" href="https://github.com/codewhale-hq/Codewhale/pull/6906">CodeWhale PR #6906</a>
-            <span class="item-tags">(rust)</span>
-            <span class="item-desc">
-              Merged contributor fix to the open-source Rust terminal coding agent.
-            </span>
-          </div>
-        </li>
-        <li>
-          <span class="stamp">2026-06</span>
-          <div>
-            <a class="item-title" href="https://github.com/jayanthvee/pocketHb">pocketHb</a>
-            <span class="item-tags">(python, pytorch)</span>
-            <span class="item-desc">
-              Open-source replication and confound audit of smartphone fingernail hemoglobin
-              estimation (Yakimov n=250). Caught a 1-line bounding-box bug that created a phantom
-              R&sup2; = +0.288 shortcut, fixed it, and published the null result (R&sup2; = &minus;0.058).
-            </span>
-          </div>
-        </li>
-      </ul>
-    </section>
+    <div class="photo-box">
+      <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="150" height="192" />
+      me_niagara.jpg<br />
+      218 KB
+    </div>
+  </div>
 
-    <section aria-labelledby="writing-heading">
-      <h2 id="writing-heading">Writing</h2>
-      <ul class="index-list">
-        <li>
-          <span class="stamp">2026-06</span>
-          <div>
-            <a class="item-title" href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">
-              Audit response: when a 1-line bbox bug creates phantom ML signal
-            </a>
-            <span class="item-tags">(github)</span>
-          </div>
-        </li>
-        <li>
-          <span class="stamp">2025</span>
-          <div>
-            <a class="item-title" href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">
-              I trained an AI to recognize F1 cars from broadcast footage
-            </a>
-            <span class="item-tags">(medium)</span>
-          </div>
-        </li>
-      </ul>
-    </section>
+  <hr />
 
-    <section aria-labelledby="notes-heading">
-      <h2 id="notes-heading">How I Build</h2>
-      <ul class="notes-list">
-        <li>Verify everything outside the system that wrote it — internal checks share the same blind spots.</li>
-        <li>Publish null results when the data says no; a wrong claim costs more than a negative result.</li>
-        <li>Plain tools, small diffs, and strict invariants beat bloated abstractions.</li>
-      </ul>
-    </section>
-  </main>
+  <h2>// Selected Work</h2>
+  <table class="work">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Project</th>
+        <th>What it is</th>
+        <th>Stack</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="mono">2026-11</td>
+        <td><strong><a href="https://github.com/jayanthvee/process-lens">process-lens</a></strong></td>
+        <td>Teach a browser task once; run it idempotently across spreadsheet rows with verification checks so nothing executes twice.</td>
+        <td class="mono">Python, TS,<br />Chrome MV3</td>
+      </tr>
+      <tr>
+        <td class="mono">2026-10</td>
+        <td><strong><a href="https://github.com/codewhale-hq/Codewhale/pull/6906">CodeWhale #6906</a></strong></td>
+        <td>Merged contributor fix for the open-source Rust terminal coding agent (Windows launcher/prompt block).</td>
+        <td class="mono">Rust</td>
+      </tr>
+      <tr>
+        <td class="mono">2026-06</td>
+        <td><strong><a href="https://github.com/jayanthvee/pocketHb">pocketHb</a></strong></td>
+        <td>Replication &amp; confound audit of smartphone fingernail hemoglobin estimation (Yakimov n=250). Caught a 1-line bbox bug creating a phantom R&sup2; = +0.288 shortcut; fixed it and published the null result (R&sup2; = &minus;0.058).</td>
+        <td class="mono">Python,<br />PyTorch</td>
+      </tr>
+    </tbody>
+  </table>
 
-  <footer class="colophon">
-    <span>plain html &amp; css &middot; no trackers &middot; no cookies</span>
-    <span>updated dec 2026</span>
-  </footer>
+  <h2>// Writing</h2>
+  <ul class="plain">
+    <li>
+      <span class="mono">[2026-06]</span>
+      <a href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">Audit response: when a 1-line bbox bug creates phantom ML signal</a>
+      — why 5 internal checks missed it and 1 external audit caught it in 10 minutes.
+    </li>
+    <li>
+      <span class="mono">[2025]</span>
+      <a href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">I trained an AI to recognize F1 cars from broadcast footage</a>
+      — YOLOv8 + Roboflow.
+    </li>
+    <li>
+      <span class="mono">[index]</span>
+      <a href="./writing/">all writing &rarr;</a>
+    </li>
+  </ul>
+
+  <h2>// Notes</h2>
+  <div class="callout">
+    1. Never let the system that wrote the code be the only thing that audits it.<br />
+    2. Publish the null result when the data says no.<br />
+    3. A 4 KB HTML file loads faster than your React hero animation.
+  </div>
+
+  <hr />
+
+  <!-- Hand-crafted 88x31 early-2000s pixel buttons -->
+  <div class="buttons-88x31" aria-label="Web badges">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
+      <rect width="88" height="31" fill="#C0C0C0"/>
+      <rect x="0" y="0" width="88" height="2" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="2" height="31" fill="#FFFFFF"/>
+      <rect x="0" y="29" width="88" height="2" fill="#404040"/>
+      <rect x="86" y="0" width="2" height="31" fill="#404040"/>
+      <rect x="3" y="3" width="24" height="25" fill="#000080"/>
+      <text x="15" y="19" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+      <text x="57" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000000">PLAIN</text>
+      <text x="57" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000080">HTML</text>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
+      <rect width="88" height="31" fill="#000000"/>
+      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#00FF00" stroke-width="1"/>
+      <text x="44" y="13" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" font-weight="700" fill="#00FF00">ZERO TRACKERS</text>
+      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#FFFFFF">NO COOKIES</text>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
+      <rect width="88" height="31" fill="#FFE600"/>
+      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#000000" stroke-width="2"/>
+      <text x="44" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000000">NO TAILWIND</text>
+      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" font-weight="700" fill="#CC0000">NO BUILD STEP</text>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
+      <rect width="88" height="31" fill="#003399"/>
+      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#FFCC00" stroke-width="2"/>
+      <text x="44" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#FFCC00">UCI CSE '29</text>
+      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#FFFFFF">IRVINE, CA</text>
+    </svg>
+  </div>
+
+  <p class="footer-meta">
+    best viewed in any browser on earth &bull; no analytics (i don't care how many hits this gets) &bull; last modified 2026-12-27
+  </p>
 
   <script>
-    (function () {
-      var btn = document.getElementById("theme-toggle");
-      var root = document.documentElement;
-      function sync() {
-        btn.textContent = root.getAttribute("data-theme") === "dark" ? "[light]" : "[dark]";
-      }
-      sync();
-      btn.addEventListener("click", function () {
-        if (root.getAttribute("data-theme") === "dark") {
-          root.removeAttribute("data-theme");
-          localStorage.setItem("theme", "light");
-        } else {
-          root.setAttribute("data-theme", "dark");
-          localStorage.setItem("theme", "dark");
-        }
-        sync();
-      });
-    })();
+    document.getElementById("invert-btn").addEventListener("click", function () {
+      var on = document.documentElement.classList.toggle("invert");
+      localStorage.setItem("invert", on ? "1" : "0");
+    });
   </script>
 </body>
 </html>
