@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-  <rect width="16" height="16" fill="#C0C0C0"/>
-  <rect x="0" y="0" width="16" height="1" fill="#FFFFFF"/>
-  <rect x="0" y="0" width="1" height="16" fill="#FFFFFF"/>
-  <rect x="0" y="15" width="16" height="1" fill="#404040"/>
-  <rect x="15" y="0" width="1" height="16" fill="#404040"/>
-  <text x="8" y="12" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#0000EE">JV</text>
+  <rect width="16" height="16" fill="#002244"/>
+  <rect x="0" y="14" width="16" height="2" fill="#FFD200"/>
+  <text x="8" y="11" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#FAF9F5">JV</text>
 </svg>

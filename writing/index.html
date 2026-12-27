@@ -3,59 +3,107 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>writing — jayanth.ca</title>
+  <title>Writing — jayanth.ca</title>
   <meta name="description" content="Notes, audits, and technical writing by Jayanth Vasupilli." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../style.css" />
   <script>
-    if (localStorage.getItem("invert") === "1") document.documentElement.classList.add("invert");
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
   </script>
 </head>
 <body>
-  <div class="topbar">
-    <span class="topbar-path">INDEX OF /jayanth.ca/writing/</span>
-    <span class="topbar-nav">
-      <a href="../">[home]</a>
-      <a href="./">[writing]</a>
-      <a href="https://github.com/jayanthvee">[github]</a>
-      <button type="button" id="invert-btn">invert</button>
-    </span>
-  </div>
+  <header class="portal-bar">
+    <div class="portal-bar-inner">
+      <span class="portal-brand">
+        <a href="../">jayanth.ca</a>
+        <span style="opacity: 0.55;">/</span>
+        <span style="color: #ffd200;">writing</span>
+      </span>
+      <span class="portal-controls">
+        <button type="button" id="theme-toggle">dark</button>
+      </span>
+    </div>
+  </header>
 
-  <h1>Writing &amp; Audits</h1>
-  <p class="subtitle">notes, post-mortems, and experiments</p>
+  <nav class="subnav" aria-label="Primary">
+    <div class="subnav-inner">
+      <div class="subnav-links">
+        <a href="../"><span class="chev">&raquo;</span>index</a>
+        <a href="../#work"><span class="chev">&raquo;</span>work</a>
+        <a href="./" aria-current="page"><span class="chev">&raquo;</span>writing</a>
+        <a href="https://github.com/jayanthvee"><span class="chev">&raquo;</span>github</a>
+        <a href="mailto:mailjaitu@gmail.com"><span class="chev">&raquo;</span>email</a>
+      </div>
+      <span class="uci-tag">UC IRVINE &middot; CSE '29 &middot; ZOT!</span>
+    </div>
+  </nav>
 
-  <hr />
+  <main class="page">
+    <section aria-labelledby="all-writing-heading">
+      <h2 id="all-writing-heading">Writing &amp; Audits</h2>
+      <ul class="index-list">
+        <li>
+          <span class="stamp">2026-06</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">Audit response: when a 1-line bbox bug creates phantom ML signal</a>
+            <span class="item-tags">(github)</span>
+            <span class="item-desc">
+              How five internal correctness checks missed a coordinate-swap bug in the Yakimov
+              n=250 fingernail dataset, why the broken crops scored R&sup2; = +0.288 on empty paper
+              and hand edges, and why real nails collapsed to a null result.
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2025</span>
+          <div>
+            <a class="item-title" href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">I trained an AI to recognize F1 cars from broadcast footage</a>
+            <span class="item-tags">(medium)</span>
+            <span class="item-desc">
+              Training a YOLOv8 computer-vision detector to identify Formula 1 cars on-track from
+              live broadcast angles.
+            </span>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-  <table class="work">
-    <thead>
-      <tr>
-        <th>Date</th>
-        <th>Title</th>
-        <th>Summary</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="mono">2026-06</td>
-        <td><strong><a href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">Audit response: when a 1-line bbox bug creates phantom ML signal</a></strong></td>
-        <td>Five internal correctness checks missed a coordinate-swap bug on the Yakimov n=250 fingernail dataset. The broken crops scored R&sup2; = +0.288 on paper/hand edges; real nails collapsed to a null result (R&sup2; = &minus;0.058).</td>
-      </tr>
-      <tr>
-        <td class="mono">2025</td>
-        <td><strong><a href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">I trained an AI to recognize F1 cars from broadcast footage</a></strong></td>
-        <td>Training a YOLOv8 computer-vision detector on live F1 broadcast angles using Roboflow.</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p class="mono"><a href="../">&larr; back to /jayanth.ca/</a></p>
+  <footer class="portal-footer">
+    <p class="footer-links">
+      <a href="../">&larr; Back to jayanth.ca</a><span class="sep">|</span>
+      <a href="https://github.com/jayanthvee">GitHub</a><span class="sep">|</span>
+      <a href="mailto:mailjaitu@gmail.com">Email</a>
+    </p>
+    <p class="footer-fine">
+      &copy; 2026 Jayanth Vasupilli &middot; Irvine, CA
+    </p>
+  </footer>
 
   <script>
-    document.getElementById("invert-btn").addEventListener("click", function () {
-      var on = document.documentElement.classList.toggle("invert");
-      localStorage.setItem("invert", on ? "1" : "0");
-    });
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      var root = document.documentElement;
+      function sync() {
+        btn.textContent = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      }
+      sync();
+      btn.addEventListener("click", function () {
+        if (root.getAttribute("data-theme") === "dark") {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        sync();
+      });
+    })();
   </script>
 </body>
 </html>

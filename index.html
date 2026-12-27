@@ -4,153 +4,273 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>jayanth.ca — Jayanth Vasupilli</title>
-  <meta name="description" content="Jayanth Vasupilli. Building AI systems at Hrud.ai. CSE @ UC Irvine '29." />
+  <meta name="description" content="Jayanth Vasupilli — CSE @ UC Irvine '29, Forward Deployed Engineer @ Hrud.ai." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
   <script>
-    if (localStorage.getItem("invert") === "1") document.documentElement.classList.add("invert");
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
   </script>
 </head>
 <body>
-  <div class="topbar">
-    <span class="topbar-path">INDEX OF /jayanth.ca/</span>
-    <span class="topbar-nav">
-      <a href="./">[home]</a>
-      <a href="./writing/">[writing]</a>
-      <a href="https://github.com/jayanthvee">[github]</a>
-      <a href="mailto:mailjaitu@gmail.com">[email]</a>
-      <button type="button" id="invert-btn">invert</button>
-    </span>
-  </div>
+  <header class="portal-bar">
+    <div class="portal-bar-inner">
+      <span class="portal-brand">
+        <a href="./">jayanth.ca</a>
+        <span style="opacity: 0.55;">/</span>
+        <span style="color: #ffd200;">index</span>
+      </span>
+      <span class="portal-controls">
+        <label for="jump-menu" style="position:absolute;left:-9999px;">Where to go</label>
+        <select id="jump-menu" aria-label="Where to go">
+          <option value="">Where to go...</option>
+          <option value="#work">Selected Work</option>
+          <option value="#writing">Writing &amp; Audits</option>
+          <option value="#notes">How I Build</option>
+          <option value="./writing/">All Writing (/writing/)</option>
+          <option value="https://github.com/jayanthvee">GitHub (@jayanthvee)</option>
+          <option value="mailto:mailjaitu@gmail.com">Send Email</option>
+        </select>
+        <button type="button" id="theme-toggle">dark</button>
+      </span>
+    </div>
+  </header>
 
-  <div class="header-grid">
-    <div class="bio-col">
-      <h1>Jayanth Vasupilli</h1>
-      <p class="subtitle">CSE @ UC Irvine '29 | Forward Deployed Engineer @ Hrud.ai | Irvine, CA</p>
-      <p>
-        I build AI systems, agents, and infra that survive contact with real users.
-        Most of my work is in private production repos; the stuff below is public.
-      </p>
-      <p>
-        Outside of code: Formula 1, powerlifting, collecting fragrances.
-      </p>
-      <p class="mono">
-        mail: <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a><br />
-        code: <a href="https://github.com/jayanthvee">github.com/jayanthvee</a><br />
-        text: <a href="https://medium.com/@mailjaitu">medium.com/@mailjaitu</a>
-      </p>
+  <nav class="subnav" aria-label="Primary">
+    <div class="subnav-inner">
+      <div class="subnav-links">
+        <a href="./" aria-current="page"><span class="chev">&raquo;</span>index</a>
+        <a href="#work"><span class="chev">&raquo;</span>work</a>
+        <a href="./writing/"><span class="chev">&raquo;</span>writing</a>
+        <a href="https://github.com/jayanthvee"><span class="chev">&raquo;</span>github</a>
+        <a href="mailto:mailjaitu@gmail.com"><span class="chev">&raquo;</span>email</a>
+      </div>
+      <span class="uci-tag">UC IRVINE &middot; CSE '29 &middot; ZOT!</span>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="intro">
+      <div class="intro-copy">
+        <h1>Jayanth Vasupilli</h1>
+        <p class="role-line">Forward Deployed Engineer @ Hrud.ai &middot; Irvine, CA</p>
+        <p>
+          Building AI systems, agents, and cloud infrastructure that actually hold up in
+          production. Outside of code: Formula 1, powerlifting, and collecting fragrances.
+        </p>
+
+        <div class="uci-strip">
+          <!-- Pixel-art Peter the Anteater emblem -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16" shape-rendering="crispEdges" role="img" aria-label="Peter the Anteater">
+            <!-- bushy tail -->
+            <rect x="0" y="6" width="2" height="3" fill="#4a4e57"/>
+            <rect x="1" y="5" width="3" height="5" fill="#5e6470"/>
+            <rect x="3" y="6" width="3" height="4" fill="#4a4e57"/>
+            <!-- torso -->
+            <rect x="6" y="5" width="9" height="6" fill="#6d7380"/>
+            <rect x="7" y="4" width="7" height="1" fill="#6d7380"/>
+            <!-- signature anteater shoulder stripe + UCI gold trim -->
+            <rect x="10" y="5" width="1" height="5" fill="#151513"/>
+            <rect x="11" y="6" width="2" height="4" fill="#151513"/>
+            <rect x="12" y="5" width="1" height="2" fill="#faf9f5"/>
+            <rect x="13" y="6" width="1" height="2" fill="#0064a4"/>
+            <rect x="14" y="6" width="1" height="1" fill="#ffd200"/>
+            <!-- ear + head -->
+            <rect x="14" y="3" width="2" height="2" fill="#4a4e57"/>
+            <rect x="15" y="5" width="4" height="4" fill="#6d7380"/>
+            <rect x="16" y="6" width="1" height="1" fill="#151513"/>
+            <!-- long snout -->
+            <rect x="19" y="6" width="2" height="3" fill="#6d7380"/>
+            <rect x="21" y="7" width="2" height="2" fill="#5e6470"/>
+            <rect x="23" y="8" width="1" height="1" fill="#151513"/>
+            <!-- legs -->
+            <rect x="7" y="11" width="2" height="3" fill="#4a4e57"/>
+            <rect x="12" y="11" width="2" height="3" fill="#4a4e57"/>
+            <rect x="7" y="14" width="3" height="1" fill="#151513"/>
+            <rect x="12" y="14" width="3" height="1" fill="#151513"/>
+          </svg>
+          <div>
+            <strong>UC Irvine</strong> — B.S. Computer Science &amp; Engineering (Class of 2029)<br />
+            <span class="zot">ZOT! ZOT! ZOT! &middot; Donald Bren ICS &amp; Samueli Engineering</span>
+          </div>
+        </div>
+
+        <p class="meta-line">
+          <a href="mailto:mailjaitu@gmail.com">mailjaitu@gmail.com</a> &middot;
+          <a href="https://github.com/jayanthvee">github.com/jayanthvee</a> &middot;
+          <a href="https://medium.com/@mailjaitu">medium.com/@mailjaitu</a>
+        </p>
+      </div>
+
+      <figure class="portrait">
+        <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="191" height="248" />
+        <figcaption>me_niagara.jpg &middot; 218 KB</figcaption>
+      </figure>
     </div>
 
-    <div class="photo-box">
-      <img src="./assets/me.jpeg" alt="Jayanth Vasupilli at Niagara Falls" width="150" height="192" />
-      me_niagara.jpg<br />
-      218 KB
+    <section id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected Work</h2>
+      <ul class="index-list">
+        <li>
+          <span class="stamp">2026-11</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/process-lens">process-lens</a>
+            <span class="item-tags">(python, ts, chrome mv3)</span>
+            <span class="item-desc">
+              Teach a browser task once; run it idempotently across every row of a spreadsheet with
+              verification checks so nothing executes twice.
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2026-10</span>
+          <div>
+            <a class="item-title" href="https://github.com/codewhale-hq/Codewhale/pull/6906">CodeWhale PR #6906</a>
+            <span class="item-tags">(rust)</span>
+            <span class="item-desc">
+              Merged contributor fix to the open-source Rust terminal coding agent.
+            </span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2026-06</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/pocketHb">pocketHb</a>
+            <span class="item-tags">(python, pytorch)</span>
+            <span class="item-desc">
+              Open-source replication and confound audit of smartphone fingernail hemoglobin
+              estimation (Yakimov n=250). Caught a 1-line bounding-box bug that created a phantom
+              R&sup2; = +0.288 shortcut, fixed it, and published the null result (R&sup2; = &minus;0.058).
+            </span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-heading">
+      <h2 id="writing-heading">Writing</h2>
+      <ul class="index-list">
+        <li>
+          <span class="stamp">2026-06</span>
+          <div>
+            <a class="item-title" href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">Audit response: when a 1-line bbox bug creates phantom ML signal</a>
+            <span class="item-tags">(github)</span>
+          </div>
+        </li>
+        <li>
+          <span class="stamp">2025</span>
+          <div>
+            <a class="item-title" href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">I trained an AI to recognize F1 cars from broadcast footage</a>
+            <span class="item-tags">(medium)</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">How I Build</h2>
+      <ul class="notes-list">
+        <li>Verify everything outside the system that wrote it — internal checks share the same blind spots.</li>
+        <li>Publish null results when the data says no; a wrong claim costs more than a negative result.</li>
+        <li>Plain tools, small diffs, and strict invariants beat bloated abstractions.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="portal-footer">
+    <!-- Classic early-2000s 88x31 web buttons (restrained palette) -->
+    <div class="badge-row" aria-label="Web buttons">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges" role="img" aria-label="UC Irvine Anteaters">
+        <rect width="88" height="31" fill="#002244"/>
+        <rect x="0" y="0" width="88" height="1" fill="#4f86b8"/>
+        <rect x="0" y="0" width="1" height="31" fill="#4f86b8"/>
+        <rect x="0" y="30" width="88" height="1" fill="#000e1c"/>
+        <rect x="87" y="0" width="1" height="31" fill="#000e1c"/>
+        <rect x="3" y="3" width="22" height="25" fill="#0064a4"/>
+        <!-- mini anteater silhouette -->
+        <rect x="5" y="13" width="3" height="4" fill="#ffd200"/>
+        <rect x="8" y="12" width="7" height="5" fill="#ffd200"/>
+        <rect x="15" y="13" width="4" height="3" fill="#ffd200"/>
+        <rect x="19" y="14" width="3" height="2" fill="#ffd200"/>
+        <rect x="9" y="17" width="2" height="3" fill="#ffd200"/>
+        <rect x="13" y="17" width="2" height="3" fill="#ffd200"/>
+        <text x="57" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#ffd200">UC IRVINE</text>
+        <text x="57" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#ffffff">CSE '29</text>
+      </svg>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges" role="img" aria-label="Plain HTML">
+        <rect width="88" height="31" fill="#dcd8cc"/>
+        <rect x="0" y="0" width="88" height="2" fill="#ffffff"/>
+        <rect x="0" y="0" width="2" height="31" fill="#ffffff"/>
+        <rect x="0" y="29" width="88" height="2" fill="#706d64"/>
+        <rect x="86" y="0" width="2" height="31" fill="#706d64"/>
+        <rect x="4" y="4" width="22" height="23" fill="#151513"/>
+        <text x="15" y="19" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#faf9f5">&lt;/&gt;</text>
+        <text x="57" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#151513">PLAIN</text>
+        <text x="57" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#0033cc">HTML</text>
+      </svg>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges" role="img" aria-label="No Trackers">
+        <rect width="88" height="31" fill="#151513"/>
+        <rect x="1" y="1" width="86" height="29" fill="none" stroke="#8a867c" stroke-width="1"/>
+        <text x="44" y="13" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" font-weight="700" fill="#faf9f5">NO TRACKERS</text>
+        <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#b8b4a8">NO COOKIES</text>
+      </svg>
+
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges" role="img" aria-label="Hrud.ai">
+        <rect width="88" height="31" fill="#f1efe7"/>
+        <rect x="0" y="0" width="88" height="2" fill="#ffffff"/>
+        <rect x="0" y="0" width="2" height="31" fill="#ffffff"/>
+        <rect x="0" y="29" width="88" height="2" fill="#706d64"/>
+        <rect x="86" y="0" width="2" height="31" fill="#706d64"/>
+        <text x="44" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#151513">FDE @</text>
+        <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#0064a4">HRUD.AI</text>
+      </svg>
     </div>
-  </div>
 
-  <hr />
-
-  <h2>// Selected Work</h2>
-  <table class="work">
-    <thead>
-      <tr>
-        <th>Date</th>
-        <th>Project</th>
-        <th>What it is</th>
-        <th>Stack</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="mono">2026-11</td>
-        <td><strong><a href="https://github.com/jayanthvee/process-lens">process-lens</a></strong></td>
-        <td>Teach a browser task once; run it idempotently across spreadsheet rows with verification checks so nothing executes twice.</td>
-        <td class="mono">Python, TS,<br />Chrome MV3</td>
-      </tr>
-      <tr>
-        <td class="mono">2026-10</td>
-        <td><strong><a href="https://github.com/codewhale-hq/Codewhale/pull/6906">CodeWhale #6906</a></strong></td>
-        <td>Merged contributor fix for the open-source Rust terminal coding agent (Windows launcher/prompt block).</td>
-        <td class="mono">Rust</td>
-      </tr>
-      <tr>
-        <td class="mono">2026-06</td>
-        <td><strong><a href="https://github.com/jayanthvee/pocketHb">pocketHb</a></strong></td>
-        <td>Replication &amp; confound audit of smartphone fingernail hemoglobin estimation (Yakimov n=250). Caught a 1-line bbox bug creating a phantom R&sup2; = +0.288 shortcut; fixed it and published the null result (R&sup2; = &minus;0.058).</td>
-        <td class="mono">Python,<br />PyTorch</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <h2>// Writing</h2>
-  <ul class="plain">
-    <li>
-      <span class="mono">[2026-06]</span>
-      <a href="https://github.com/jayanthvee/pocketHb/blob/main/docs/audit_response.md">Audit response: when a 1-line bbox bug creates phantom ML signal</a>
-      — why 5 internal checks missed it and 1 external audit caught it in 10 minutes.
-    </li>
-    <li>
-      <span class="mono">[2025]</span>
-      <a href="https://medium.com/@mailjaitu/i-trained-an-ai-to-recognize-f1-cars-in-record-time-with-roboflow-5a4bb30d2218">I trained an AI to recognize F1 cars from broadcast footage</a>
-      — YOLOv8 + Roboflow.
-    </li>
-    <li>
-      <span class="mono">[index]</span>
-      <a href="./writing/">all writing &rarr;</a>
-    </li>
-  </ul>
-
-  <h2>// Notes</h2>
-  <div class="callout">
-    1. Never let the system that wrote the code be the only thing that audits it.<br />
-    2. Publish the null result when the data says no.<br />
-    3. A 4 KB HTML file loads faster than your React hero animation.
-  </div>
-
-  <hr />
-
-  <!-- Hand-crafted 88x31 early-2000s pixel buttons -->
-  <div class="buttons-88x31" aria-label="Web badges">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
-      <rect width="88" height="31" fill="#C0C0C0"/>
-      <rect x="0" y="0" width="88" height="2" fill="#FFFFFF"/>
-      <rect x="0" y="0" width="2" height="31" fill="#FFFFFF"/>
-      <rect x="0" y="29" width="88" height="2" fill="#404040"/>
-      <rect x="86" y="0" width="2" height="31" fill="#404040"/>
-      <rect x="3" y="3" width="24" height="25" fill="#000080"/>
-      <text x="15" y="19" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
-      <text x="57" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000000">PLAIN</text>
-      <text x="57" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000080">HTML</text>
-    </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
-      <rect width="88" height="31" fill="#000000"/>
-      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#00FF00" stroke-width="1"/>
-      <text x="44" y="13" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" font-weight="700" fill="#00FF00">ZERO TRACKERS</text>
-      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#FFFFFF">NO COOKIES</text>
-    </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
-      <rect width="88" height="31" fill="#FFE600"/>
-      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#000000" stroke-width="2"/>
-      <text x="44" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#000000">NO TAILWIND</text>
-      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" font-weight="700" fill="#CC0000">NO BUILD STEP</text>
-    </svg>
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" shape-rendering="crispEdges">
-      <rect width="88" height="31" fill="#003399"/>
-      <rect x="1" y="1" width="86" height="29" fill="none" stroke="#FFCC00" stroke-width="2"/>
-      <text x="44" y="14" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" font-weight="700" fill="#FFCC00">UCI CSE '29</text>
-      <text x="44" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="8" fill="#FFFFFF">IRVINE, CA</text>
-    </svg>
-  </div>
-
-  <p class="footer-meta">
-    best viewed in any browser on earth &bull; no analytics (i don't care how many hits this gets) &bull; last modified 2026-12-27
-  </p>
+    <p class="footer-links">
+      <a href="./">Home</a><span class="sep">|</span>
+      <a href="./writing/">Writing</a><span class="sep">|</span>
+      <a href="https://github.com/jayanthvee">GitHub</a><span class="sep">|</span>
+      <a href="https://medium.com/@mailjaitu">Medium</a><span class="sep">|</span>
+      <a href="mailto:mailjaitu@gmail.com">Email</a>
+    </p>
+    <p class="footer-fine">
+      Best viewed in any browser &middot; Zero frameworks &middot; Last updated Dec 2026<br />
+      &copy; 2026 Jayanth Vasupilli &middot; Irvine, CA
+    </p>
+  </footer>
 
   <script>
-    document.getElementById("invert-btn").addEventListener("click", function () {
-      var on = document.documentElement.classList.toggle("invert");
-      localStorage.setItem("invert", on ? "1" : "0");
-    });
+    (function () {
+      var jump = document.getElementById("jump-menu");
+      jump.addEventListener("change", function () {
+        if (!jump.value) return;
+        window.location.href = jump.value;
+        jump.selectedIndex = 0;
+      });
+
+      var btn = document.getElementById("theme-toggle");
+      var root = document.documentElement;
+      function sync() {
+        btn.textContent = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      }
+      sync();
+      btn.addEventListener("click", function () {
+        if (root.getAttribute("data-theme") === "dark") {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        sync();
+      });
+    })();
   </script>
 </body>
 </html>
