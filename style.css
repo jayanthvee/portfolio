@@ -212,22 +212,18 @@ a:hover {
 .uci-row {
   display: flex;
   align-items: center;
-  gap: 11px;
-  margin: 1rem 0 0.25rem;
-  padding: 8px 11px;
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-left: 3px solid var(--uci-blue);
-  font-size: 0.92rem;
+  gap: 10px;
+  margin: 0.9rem 0 0.25rem;
+  font-size: 0.94rem;
   line-height: 1.4;
 }
 
 .uci-row img {
   display: block;
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
   object-fit: contain;
-  flex: 0 0 30px;
+  flex: 0 0 28px;
 }
 
 .uci-sub {
@@ -357,7 +353,7 @@ h2 {
   color: inherit;
 }
 
-.media-card:hover .media-title {
+a.media-card:hover .media-title {
   color: var(--link);
   text-decoration: underline;
 }
@@ -405,22 +401,23 @@ h2 {
 
 .golf-frame {
   margin: 2px 0 0;
-  max-width: 360px;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .golf-frame img {
   display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: 50% 46%;
+  width: 210px;
+  height: auto;
   border: 1px solid var(--rule);
   background: var(--surface);
 }
 
 .golf-frame figcaption {
-  margin-top: 6px;
-  font-size: 0.92rem;
+  margin: 0;
+  font-size: 0.94rem;
   color: var(--ink);
 }
 
